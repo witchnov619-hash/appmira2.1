@@ -1,0 +1,5 @@
+python -m streamlit run AppMira.py
+
+streamlit run app.py
+
+& 'C:\Users\witch\AppData\Local\Programs\Python\Python312\python.exe' -m streamlit run 'c:/交易所工作/BTC程式文件-新/Zython_A4/AppMiraBackTest V2- 原版/AppMira.py'streamlit run 'c:/交易所工作/BTC程式文件-新/幣圈新工作4/AppMiraBackTest V3/AppMira.py'
